@@ -32,7 +32,7 @@ for assessing grid reliability. In revision in *Applied Energy* - December 2026.
 
 ## Code reference
 Burleyson, C.D., N. Voisin, O. Anderson, H. Wan, and C. Bracken (2026). Supporting code for Burleyson et al. 2026 - 
-Applied Energy [Code]. Zenodo. https://doi.org/10.5281/zenodo.23091918.
+Applied Energy [Code]. Zenodo. https://doi.org/10.5281/zenodo.24764984.
 
 ## Data references
 ### Input and output data
