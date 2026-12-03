@@ -28,7 +28,7 @@ selecting stress events.
 
 ## Journal reference
 Burleyson, C.D., N. Voisin, O. Anderson, H. Wan, and C. Bracken (2026). Characterizing diversity in heat wave responses 
-for assessing grid reliability. In revision in *Applied Energy* - October 2026.
+for assessing grid reliability. In revision in *Applied Energy* - December 2026.
 
 ## Code reference
 Burleyson, C.D., N. Voisin, O. Anderson, H. Wan, and C. Bracken (2026). Supporting code for Burleyson et al. 2026 - 
@@ -39,7 +39,7 @@ Applied Energy [Code]. Zenodo. https://doi.org/10.5281/zenodo.23091918.
 The data needed to reproduce this analysis is stored in the public data repository linked below.
 | Dataset | Repository Link | DOI |
 |:-------:|:---------------:|:---:|
-| Supporting data for Burleyson et al. 2026 - Applied Energy | https://zenodo.org/records/23024498 | https://doi.org/10.5281/zenodo.23024498 |
+| Supporting data for Burleyson et al. 2026 - Applied Energy | https://zenodo.org/records/24764900 | https://doi.org/10.5281/zenodo.24764900 |
 
 ## Reproduce my experiment
 The following scripts pre-process the data in preparation for the analysis notebooks. They assume that you have the output
